@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+</head>
+<body>
+    
+
+<nav class="bg-white border-gray-200 dark:bg-gray-900">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="Yellow_and_Green_Modern_Logo-removebg-preview.png" class="h-18" alt="Yanou Logo" />
+        <span class="self-center text-2xl font-extrabold whitespace-nowrap text-red-600
+        ">YanRou</span>
+    </a>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+        <li>
+          <a href="#home" class="block py-2 px-3 text-white bg-red-700 rounded-sm md:bg-transparent md:text-red-700 md:p-0 dark:text-white md:dark:text-red-500" aria-current="page">Home</a>
+        </li>
+        <li>
+          <a href="#profil" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-red-700 md:p-0 dark:text-white md:dark:hover:text-red-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Our Profile</a>
+        </li>
+        <li>
+          <a href="#profil" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-red-700 md:p-0 dark:text-white md:dark:hover:text-red-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Portofolio</a>
+        </li>
+        <li>
+          <a href="#massage" class="block py-2 px-3 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:border-0 md:hover:text-red-700 md:p-0 dark:text-white md:dark:hover:text-red-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent">Massage Us</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+</nav>
+
+<div id="home" class="bg-white border-gray-900 max-w-screen-xl items-center justify-between mx-auto p-9" style="height: 578px;">
+    <h1 class="mb-4 text-4xl font-extrabold leading-none tracking-tight text-gray-900 md:text-5xl lg:text-6xl dark:text-white">Hello, Welcome to  <span class="text-red-600 dark:text-red-500">YanRou</span> website Digital Marketing</h1>
+    <p class="text-lg font-normal text-gray-500 lg:text-xl dark:text-gray-400">Ini adalah Website pertama saya</p>
+</div>
+
+
+<div id="profil" class="bg-white border-gray-900 max-w-screen-xl items-center justify-content mx-auto p-9" style="height: 578px;">
+    <h1 class="mb-4 text-4xl font-semibold leading-none tracking-tight text-red-900 md:text-3xl lg:text-5xl dark:text-white">Our Headquarter</h1>
+    <div class="flex justify-center mt-20">
+        <div >
+            <img src="bandung.jpg" alt="bandung" class="w-48 mx-10 h-48 " style="object-fit:cover ; border-radius: 50%; overflow: hidden;">
+            <h4 class="text-center font-extrabold text-3xl mt-5">Bandung</h4>
+        </div>
+        <div>
+            <img src="jakarta.jpg" alt="jakarta" class="w-48 mx-10 h-48" style="object-fit:cover ; border-radius: 50%; overflow: hidden;">
+            <h4 class="text-center font-extrabold text-3xl mt-5">jakarta</h4>
+        </div>
+        <div>
+            <img src="surabaya.jpeg" alt="surabaya" class="w-48 h-48 mx-10" style="object-fit:cover ; border-radius: 50%; overflow: hidden;">
+            <h4 class="text-center font-extrabold text-3xl mt-5">Surabaya</h4>
+        </div>
+    </div>
+</div>
+
+<div id="massage" class=" bg-white border-gray-900 max-w-screen-xl items-center justify-content mx-auto p-9" style="height: 578px;">
+    <h1 class="mb-4 text-4xl font-semibold leading-none tracking-tight text-red-900 md:text-3xl lg:text-5xl dark:text-white">Massage Us</h1>
+    <div class="flex justify-start  mt-10" >
+        <div class="border-1" style="width: 500px;">
+            
+            <!-- FORM -->
+            <form id="myForm" class="bg-white p-6 rounded-lg shadow-md w-200 md:w-1/2">
+            
+
+            <div class="mb-4">
+                <label for="nama" class="block font-medium">Nama:</label>
+                <input type="text" id="nama" class="w-100 mt-1 p-2 border rounded" />
+                <p id="error-nama" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <div class="mb-4">
+                <label for="tanggal" class="block font-medium">Tanggal Lahir:</label>
+                <input type="date" id="tanggal" class="w-100 mt-1 p-2 border rounded" />
+                <p id="error-tanggal" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <div class="mb-4">
+                <span class="block font-medium mb-1">Jenis Kelamin:</span>
+                <div class="flex mx-auto">
+                <label><input type="radio" name="gender" value="Laki-laki" class="mr-1">Laki-laki</label>
+                <label><input type="radio" name="gender" value="Perempuan" class="mr-1 mx-1">Perempuan</label>
+                </div>
+                <p id="error-gender" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <div class="mb-4">
+                <label for="pesan" class="block font-medium">Pesan:</label>
+                <textarea id="pesan" rows="4" class="w-100 mt-1 p-2 border rounded"></textarea>
+                <p id="error-pesan" class="text-red-500 text-sm mt-1"></p>
+            </div>
+
+            <button type="submit" class="bg-blue-600 text-white w-100 px-4 py-2 rounded hover:bg-blue-700">
+                Submit
+            </button>
+            </form>
+
+            
+
+        </div>
+        <div class="border-1 mx-10 w-200 h-100 p-10">
+            <h2 class="text-2xl font-semibold mb-4">Hasil Submit</h2>
+            <p><strong>Nama:</strong> <span id="hasil-nama">-</span></p>
+            <p><strong>Tanggal:</strong> <span id="hasil-tanggal">-</span></p>
+            <p><strong>Jenis Kelamin:</strong> <span id="hasil-gender">-</span></p>
+            <p><strong>Pesan:</strong> <span id="hasil-pesan">-</span></p>
+            </div>
+        </div>
+        
+        
+        
+        </div>
+        
+    </div>
+</div>
+
+<footer class="bg-white border-gray-900 max-w-screen-xl  justify-content mx-auto p-9 mt-20 ">
+    <div class="flex justify-content-end">
+        <p>Created by Ardiyanti</p>
+
+    </div>
+</footer>
+
+<!-- SCRIPT -->
+  <script>
+    document.getElementById("myForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const tanggal = document.getElementById("tanggal").value;
+      const pesan = document.getElementById("pesan").value.trim();
+      const genderRadio = document.querySelector('input[name="gender"]:checked');
+
+      // Reset error messages
+      document.getElementById("error-nama").textContent = "";
+      document.getElementById("error-tanggal").textContent = "";
+      document.getElementById("error-gender").textContent = "";
+      document.getElementById("error-pesan").textContent = "";
+
+      let valid = true;
+
+      if (nama === "") {
+        document.getElementById("error-nama").textContent = "Nama wajib diisi.";
+        valid = false;
+      }
+
+      if (tanggal === "") {
+        document.getElementById("error-tanggal").textContent = "Tanggal wajib diisi.";
+        valid = false;
+      }
+
+      if (!genderRadio) {
+        document.getElementById("error-gender").textContent = "Pilih jenis kelamin.";
+        valid = false;
+      }
+
+      if (pesan === "") {
+        document.getElementById("error-pesan").textContent = "Pesan wajib diisi.";
+        valid = false;
+      }
+
+      if (valid) {
+        document.getElementById("hasil-nama").textContent = nama;
+        document.getElementById("hasil-tanggal").textContent = tanggal;
+        document.getElementById("hasil-gender").textContent = genderRadio.value;
+        document.getElementById("hasil-pesan").textContent = pesan;
+
+        // Optional: this.reset();
+      }
+    });
+  </script>
+
+
+
+
+</body>
+</html>
